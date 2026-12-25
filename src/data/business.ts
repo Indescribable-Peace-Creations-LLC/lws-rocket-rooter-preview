@@ -1,0 +1,15 @@
+export const BUSINESS = {
+  name: "Rocket Rooter",
+  trade: "Local Plumber",
+  addressLine: "13819 Meridian East Ste C",
+  cityStateZip: "Puyallup, WA 98373",
+  address: "13819 Meridian East Ste C, Puyallup, WA 98373",
+  phoneDisplay: "(253) 200-4377",
+  phoneTel: "tel:+12532004377",
+  rating: "4.9",
+  reviewCount: 261,
+  ratingSource: "BestProsInTown",
+  facebookUrl: "https://www.facebook.com/1460012740897425",
+  instagramUrl: "https://www.instagram.com/rocket_rooter",
+  serviceArea: "Puyallup and Pierce County",
+} as const;
